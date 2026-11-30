@@ -1,0 +1,18 @@
+OS RESOURCE MANAGEMENT SIMULATOR — SAMPLE EXECUTION
+==========================================================
+FCFS: avg waiting=4.75, avg turnaround=8.75
+  Trace: P1[0-7] | P2[7-11] | P3[11-12] | P4[12-16]
+SJF: avg waiting=4.0, avg turnaround=8.0
+  Trace: P1[0-7] | P3[7-8] | P2[8-12] | P4[12-16]
+Priority: avg waiting=5.5, avg turnaround=9.5
+  Trace: P1[0-7] | P2[7-11] | P4[11-15] | P3[15-16]
+Round Robin: avg waiting=5.0, avg turnaround=9.0
+  Trace: P1[0-2] | P2[2-4] | P1[4-6] | P3[6-7] | P2[7-9] | P4[9-11] | P1[11-13] | P4[13-15] | P1[15-16]
+First Fit: 3/4 allocated
+Best Fit: 4/4 allocated
+Worst Fit: 3/4 allocated
+Banker's safety: SAFE; sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+Disk FCFS: movement=640; order=[98, 183, 37, 122, 14, 124, 65, 67]
+Disk SSTF: movement=236; order=[65, 67, 37, 14, 98, 122, 124, 183]
+Disk SCAN: movement=331; order=[65, 67, 98, 122, 124, 183, 199, 37, 14]
+Disk CSCAN: movement=382; order=[65, 67, 98, 122, 124, 183, 199, 0, 14, 37]
